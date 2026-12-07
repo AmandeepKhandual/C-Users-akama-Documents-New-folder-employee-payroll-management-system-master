@@ -1,0 +1,440 @@
+<!-- Professional Payroll System Shell -->
+
+<div class="app-shell">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">P</div>
+      <div>
+        <div class="brand-name">PayrollPro</div>
+        <div class="brand-subtitle">Management System</div>
+      </div>
+    </div>
+
+    <div class="menu-title">MAIN MENU</div>
+
+    <nav class="sidebar-menu">
+
+      <a routerLink="/dashboard" routerLinkActive="active" class="menu-item">
+        <span class="menu-icon">⌂</span>
+        <span>Dashboard</span>
+      </a>
+
+      <a routerLink="/employees" routerLinkActive="active" class="menu-item">
+        <span class="menu-icon">♙</span>
+        <span>Employees</span>
+      </a>
+
+      <a routerLink="/payroll" routerLinkActive="active" class="menu-item">
+        <span class="menu-icon">▣</span>
+        <span>Payroll</span>
+      </a>
+
+      <a routerLink="/leave" routerLinkActive="active" class="menu-item">
+        <span class="menu-icon">◷</span>
+        <span>Leave Management</span>
+      </a>
+
+    </nav>
+
+    <div class="menu-title">SYSTEM</div>
+
+    <nav class="sidebar-menu">
+
+      <a routerLink="/profile" routerLinkActive="active" class="menu-item">
+        <span class="menu-icon">◉</span>
+        <span>Profile</span>
+      </a>
+
+      <a class="menu-item">
+        <span class="menu-icon">⚙</span>
+        <span>Settings</span>
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="user-mini">
+        <div class="avatar">A</div>
+
+        <div class="user-info">
+          <strong>Administrator</strong>
+          <small>Admin Account</small>
+        </div>
+
+        <span class="online-dot"></span>
+      </div>
+
+      <button class="logout-btn">
+        <span>⇥</span>
+        Logout
+      </button>
+    </div>
+
+  </aside>
+
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Topbar -->
+    <header class="topbar">
+
+      <div class="topbar-left">
+        <button class="mobile-menu">☰</button>
+
+        <div>
+          <h1>Payroll Management</h1>
+          <p>Manage your workforce efficiently</p>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+
+        <button class="icon-button">
+          🔔
+          <span class="notification-dot"></span>
+        </button>
+
+        <div class="top-profile">
+          <div class="avatar">A</div>
+
+          <div>
+            <strong>Admin</strong>
+            <small>Administrator</small>
+          </div>
+
+          <span>⌄</span>
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- Page Content -->
+    <section class="page-container">
+
+      <!-- Welcome -->
+      <div class="welcome-section">
+
+        <div>
+          <span class="welcome-label">OVERVIEW</span>
+
+          <h2>Welcome back, Admin 👋</h2>
+
+          <p>
+            Here's what's happening with your payroll system today.
+          </p>
+        </div>
+
+        <div class="date-box">
+          <span>📅</span>
+          <div>
+            <small>Today</small>
+            <strong>{{ currentDate | date:'dd MMM yyyy' }}</strong>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- Statistics -->
+      <div class="stats-grid">
+
+        <div class="stat-card employees-card">
+
+          <div class="stat-top">
+            <div class="stat-icon">♙</div>
+            <span class="stat-change positive">+12%</span>
+          </div>
+
+          <div class="stat-value">05</div>
+          <div class="stat-label">Total Employees</div>
+
+          <div class="progress">
+            <div class="progress-bar" style="width: 75%"></div>
+          </div>
+
+          <small>Active workforce</small>
+
+        </div>
+
+
+        <div class="stat-card payroll-card">
+
+          <div class="stat-top">
+            <div class="stat-icon">₹</div>
+            <span class="stat-change positive">+8.4%</span>
+          </div>
+
+          <div class="stat-value">₹2.50L</div>
+          <div class="stat-label">Monthly Payroll</div>
+
+          <div class="progress">
+            <div class="progress-bar" style="width: 68%"></div>
+          </div>
+
+          <small>Current payroll cycle</small>
+
+        </div>
+
+
+        <div class="stat-card leave-card">
+
+          <div class="stat-top">
+            <div class="stat-icon">◷</div>
+            <span class="stat-change warning">03</span>
+          </div>
+
+          <div class="stat-value">03</div>
+          <div class="stat-label">Leave Requests</div>
+
+          <div class="progress">
+            <div class="progress-bar" style="width: 42%"></div>
+          </div>
+
+          <small>Pending approval</small>
+
+        </div>
+
+
+        <div class="stat-card salary-card">
+
+          <div class="stat-top">
+            <div class="stat-icon">✓</div>
+            <span class="stat-change positive">98%</span>
+          </div>
+
+          <div class="stat-value">98%</div>
+          <div class="stat-label">Payroll Processed</div>
+
+          <div class="progress">
+            <div class="progress-bar" style="width: 98%"></div>
+          </div>
+
+          <small>Processing efficiency</small>
+
+        </div>
+
+      </div>
+
+
+      <!-- Main Dashboard -->
+      <div class="dashboard-grid">
+
+        <!-- Payroll Overview -->
+        <div class="dashboard-card chart-card">
+
+          <div class="card-header">
+
+            <div>
+              <h3>Payroll Overview</h3>
+              <p>Monthly payroll statistics</p>
+            </div>
+
+            <select>
+              <option>2026</option>
+              <option>2025</option>
+            </select>
+
+          </div>
+
+          <div class="chart">
+
+            <div class="chart-y">
+              <span>3L</span>
+              <span>2L</span>
+              <span>1L</span>
+              <span>0</span>
+            </div>
+
+            <div class="bars">
+
+              <div class="bar-group">
+                <div class="bar" style="height:55%"></div>
+                <span>Jan</span>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="height:70%"></div>
+                <span>Feb</span>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="height:48%"></div>
+                <span>Mar</span>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="height:82%"></div>
+                <span>Apr</span>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar" style="height:64%"></div>
+                <span>May</span>
+              </div>
+
+              <div class="bar-group">
+                <div class="bar active-bar" style="height:90%"></div>
+                <span>Jun</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Quick Actions -->
+        <div class="dashboard-card">
+
+          <div class="card-header">
+            <div>
+              <h3>Quick Actions</h3>
+              <p>Frequently used features</p>
+            </div>
+          </div>
+
+          <div class="quick-actions">
+
+            <a routerLink="/employees" class="quick-action">
+              <div class="quick-icon blue">♙</div>
+              <div>
+                <strong>Employees</strong>
+                <small>Manage employees</small>
+              </div>
+              <span>→</span>
+            </a>
+
+            <a routerLink="/payroll" class="quick-action">
+              <div class="quick-icon green">₹</div>
+              <div>
+                <strong>Payroll</strong>
+                <small>Process salaries</small>
+              </div>
+              <span>→</span>
+            </a>
+
+            <a routerLink="/leave" class="quick-action">
+              <div class="quick-icon orange">◷</div>
+              <div>
+                <strong>Leave Requests</strong>
+                <small>Review requests</small>
+              </div>
+              <span>→</span>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Recent Employees -->
+      <div class="dashboard-card recent-card">
+
+        <div class="card-header">
+
+          <div>
+            <h3>Recent Employees</h3>
+            <p>Recently added employees</p>
+          </div>
+
+          <a routerLink="/employees" class="view-all">
+            View All →
+          </a>
+
+        </div>
+
+
+        <div class="employee-table">
+
+          <div class="table-head">
+            <span>EMPLOYEE</span>
+            <span>DEPARTMENT</span>
+            <span>DESIGNATION</span>
+            <span>STATUS</span>
+          </div>
+
+
+          <div class="table-row">
+
+            <div class="employee-name">
+              <div class="table-avatar">RS</div>
+              <div>
+                <strong>Rahul Sharma</strong>
+                <small>EMP001</small>
+              </div>
+            </div>
+
+            <span>Engineering</span>
+
+            <span>Software Engineer</span>
+
+            <span class="status active-status">
+              <i></i> Active
+            </span>
+
+          </div>
+
+
+          <div class="table-row">
+
+            <div class="employee-name">
+              <div class="table-avatar">AK</div>
+              <div>
+                <strong>Employee 002</strong>
+                <small>EMP002</small>
+              </div>
+            </div>
+
+            <span>Engineering</span>
+
+            <span>Developer</span>
+
+            <span class="status active-status">
+              <i></i> Active
+            </span>
+
+          </div>
+
+
+          <div class="table-row">
+
+            <div class="employee-name">
+              <div class="table-avatar">AM</div>
+              <div>
+                <strong>Employee 003</strong>
+                <small>EMP003</small>
+              </div>
+            </div>
+
+            <span>HR</span>
+
+            <span>HR Manager</span>
+
+            <span class="status active-status">
+              <i></i> Active
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+
+<!-- Existing Angular pages -->
+<router-outlet></router-outlet>
